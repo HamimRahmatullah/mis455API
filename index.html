@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Explorer | TheMealDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="logo" href="#">Recipe<span>Explorer</span></a>
+      <span class="api-label">Recipes from TheMealDB</span>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">A WORLD OF FLAVOUR</p>
+      <h1>What would you like to cook?</h1>
+      <p class="subtitle">Find inspiring meals and discover something delicious today.</p>
+      <form id="search-form" class="search-form">
+        <input type="text" id="search-input"
+          placeholder="Try biryani, chicken, pasta..."
+          aria-label="Search meals" required>
+        <button type="submit">Find Recipes</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="results-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE RECIPES</p>
+          <h2 id="results-title">Featured recipes</h2>
+        </div>
+        <span id="result-count" class="result-count">Up to 5 recipes</span>
+      </div>
+      <p id="status-message" class="status-message" role="status">Loading recipes...</p>
+      <div id="meal-container" class="meal-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Recipe Explorer · Meal information and images by
+      <a href="https://www.themealdb.com/" target="_blank" rel="noopener noreferrer">TheMealDB</a>
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
